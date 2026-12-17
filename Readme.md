@@ -12,7 +12,8 @@
 | 9 | 2026年11月26日 | 新規1 | https://github.com/keita-n-ac/Seminar2/blob/main/seminar2-7-ex.md | 
 | 10 | 2026年12月3日 | 新規1 | https://github.com/keita-n-ac/Seminar2/blob/main/seminar2-7-ex.md | 
 | - | 2026年12月10日 | 休講 |  | 
-| 11 | 2026年12月3日 | 新規2 | https://github.com/keita-n-ac/Seminar2/blob/main/seminar2-8-ex.md | 
+| 11 | 2026年12月17日 | 新規2 | https://github.com/keita-n-ac/Seminar2/blob/main/seminar2-8-ex.md | 
+| 12 | 2026年12月24日 | 新規2 | https://github.com/keita-n-ac/Seminar2/blob/main/seminar2-8-ex.md | 
 
 
 ## 解答例ページ
